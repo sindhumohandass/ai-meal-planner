@@ -1,0 +1,24 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  margin-top: 60px;
+}
+
+input {
+  padding: 10px;
+  width: 300px;
+}
+
+button {
+  padding: 10px 15px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+pre {
+  margin-top: 30px;
+  background: #f2f2f2;
+  padding: 20px;
+  display: inline-block;
+  text-align: left;
+}
